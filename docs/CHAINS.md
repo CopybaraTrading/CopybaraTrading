@@ -10,6 +10,7 @@
 | **Base** | Coming soon | ETH, USDC | Built; switched off during the beta. |
 | **Ethereum** | Coming soon | ETH, USDC | Built; switched off during the beta. |
 | **Polymarket** (Polygon) | Beta | USDC from several chains, converted to pUSD | Copies bets from Polymarket bettors. See below. |
+| **Hyperliquid** (perps) | Paper now, real money soon | Dollars from any Copybara balance, or USDC on Arbitrum | Copies perps traders. See below. |
 
 ## On every chain
 
@@ -32,3 +33,11 @@
 - **Coming soon:**
   - collecting winnings from bets held to the result;
   - moving money out of your Polymarket balance from the website.
+
+## Hyperliquid
+
+- **Where it works.** Hyperliquid doesn't allow trading from some countries and regions. Copybara checks your location before turning real money on, and again before each new position. Where it isn't allowed, open positions can still be closed.
+- **Your Hyperliquid account** is your Copybara EVM wallet. Every position uses isolated margin.
+- **Adding money.** From any of your Copybara balances (bridged straight into the account, from $10), or send USDC on Arbitrum to your account address.
+- **Taking money out.** As USDC on Arbitrum, to an address you choose, signed by your own wallet in the browser. Hyperliquid keeps $1 of each withdrawal.
+- **Paper first.** Copies run on a $1,000 paper balance at real prices until you turn on real money. The paper balance never resets.

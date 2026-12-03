@@ -60,3 +60,14 @@ Copying a bettor works the same way, with a few differences:
 - **Checks.** Your copy settings are checked first: the price range, price movement, time until the market ends, market liquidity, categories, their minimum bet, and your daily, per-market and open-bet limits.
 - **Placing.** The bet is placed as a fill-or-kill order with a price limit. It fills at once at your price or better, or not at all.
 - **Selling.** When they sell, you sell the same share, unless you chose to hold to the result. Your own take profit and stop loss can also sell.
+
+## Hyperliquid perps
+
+Copying a perps trader works the same way again, with these differences:
+
+- **Spotting.** Their fills are read from Hyperliquid every few seconds. Positions they already had open when you started copying aren't copied.
+- **Sizing.** You open the same position with your own amount, at your own leverage or theirs. When they add to it or close part of it, yours changes by the same percentage. **Inverse trade** takes the opposite side of everything they do.
+- **Placing.** The entry is an immediate-or-cancel order priced a little through the mid, so it fills at once or not at all. Every position uses **isolated margin**: a liquidation can take only the money put on that position.
+- **Exits.** Your stop loss and take profit rest on Hyperliquid itself as reduce-only triggers, so they work even if Copybara is down. Copybara also watches the liquidation price and closes a position that gets too close to it. When they close, yours closes.
+- **Paper first.** Until you turn on real money in your perps wallet, copies run on a paper balance at real prices.
+- **Real money.** Your Copybara wallet is your Hyperliquid account. You turn real money on from a place Hyperliquid allows trading from, approve Copybara's fee on your account with one signature, add money (from any Copybara balance, or USDC on Arbitrum), and take it out as USDC on Arbitrum, signed by you. Copybara never signs a transfer or a withdrawal.

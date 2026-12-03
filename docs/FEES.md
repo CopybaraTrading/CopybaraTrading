@@ -8,6 +8,7 @@
 | **Moving money between chains** | None | The bridge's own fee and network fees |
 | **Deposits and withdrawals** | None | The network fee |
 | **Polymarket bet** | 0.5% of each bet, added by Polymarket | None: Polymarket pays the network fee |
+| **Hyperliquid perps order** | 0.1% of the position size, added by Hyperliquid as a builder fee, going in and again coming out | Hyperliquid's own trading fee (0.045% taker); no network fee. Hyperliquid keeps $1 of each withdrawal |
 
 - **No subscription,** and no fee on profits.
 - **Only on trades that go through.** A trade that fails or is skipped costs no Copybara fee. A failed transaction can still cost a network fee.

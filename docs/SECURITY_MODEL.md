@@ -20,6 +20,7 @@ When you turn trading on, you allow Copybara to ask your wallet to sign some tra
 - **Moves between your own wallets,** such as bridging your funds to the chain a copy trades on.
 - **Copybara's fee** on trades the bot makes. See [FEES.md](FEES.md).
 - **Polymarket orders** on Polymarket's own exchange contracts, from your own Polymarket wallet, within your copy limits.
+- **Hyperliquid perps orders** from your own Hyperliquid account, within your copy settings: entries, closes, stop losses, take profits, leverage. Never a transfer or a withdrawal: those only your own wallet can sign, in your browser.
 
 Anything else, such as sending your funds to someone else's address, is refused.
 
@@ -43,6 +44,17 @@ For Polymarket bets, the guard checks the bet itself before signing:
 - the price is close to the live order book;
 - the amount is within your limits;
 - the bettor you copy really placed that bet.
+
+For Hyperliquid perps, the guard checks each order before signing:
+
+- it is an order, a cancel or a leverage change (isolated only), never a transfer;
+- it matches an order Copybara's own copier wrote down seconds before, in coin, side, size and leverage;
+- Copybara's builder fee is 0.1% or less, and the price is close to the live mid;
+- the amount is within the copy's margin and your limits, and within Copybara's own daily caps;
+- the trader you copy really made that trade on Hyperliquid in the last few minutes;
+- you are somewhere Hyperliquid allows trading from, and neither your kill switch nor Copybara's halt is on.
+
+Money into Hyperliquid is the one transfer allowed: your own USDC on Arbitrum to Hyperliquid's bridge, of $10 or more. Approving Copybara's fee and withdrawing are signed by your own wallet; the API only passes them on after checking the signature is yours.
 
 ## Stopping everything
 

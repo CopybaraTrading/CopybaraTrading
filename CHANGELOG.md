@@ -2,6 +2,11 @@
 
 What changed in Copybara, newest first. Small fixes are grouped together.
 
+## 3 December 2026
+
+- **Hyperliquid: real-money perps copying, built and switched off.** Turn on real money in your perps wallet: a location check, a one-time approval of Copybara's 0.1% builder fee signed by your own wallet, add money from any Copybara balance or USDC on Arbitrum, take it out as USDC on Arbitrum. Copies open real positions with isolated margin, your stop loss and take profit resting on Hyperliquid itself, and a liquidation watch. Every order is checked by the guard before signing; the bot can never sign a transfer or a withdrawal. Real money opens once Copybara's own test run is done; until then copies stay on paper.
+- **Risk warning:** what leverage and liquidation mean for a perps copy.
+
 ## 22 November 2026
 
 - **Status page:** [copybara.trading/status](https://copybara.trading/status) shows whether each part of Copybara is working, and any incidents.
