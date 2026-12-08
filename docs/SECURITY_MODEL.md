@@ -17,7 +17,7 @@ When you turn trading on, you allow Copybara to ask your wallet to sign some tra
 
 - **Swaps** through approved exchanges and routers, for copies, your exit rules and your own sales.
 - **Approvals of the exact amount** a swap needs, only to those approved exchanges. Never unlimited approvals to anyone else.
-- **Moves between your own wallets,** such as bridging your funds to the chain a copy trades on.
+- **Moves between your own wallets,** such as bridging your funds to the chain a copy trades on, or into your Polymarket or perps balance.
 - **Copybara's fee** on trades the bot makes. See [FEES.md](FEES.md).
 - **Polymarket orders** on Polymarket's own exchange contracts, from your own Polymarket wallet, within your copy limits.
 - **Hyperliquid perps orders** from your own Hyperliquid account, within your copy settings: entries, closes, stop losses, take profits, leverage. Never a transfer or a withdrawal: those only your own wallet can sign, in your browser.

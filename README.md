@@ -1,15 +1,19 @@
 # Copybara 🦫
 
-**Calm bot. Fast copy.** Paste any wallet and Copybara makes the same trades for you, sized and sold by your own rules. Or pick a top Polymarket bettor and copy their bets.
+**Calm bot. Fast copy.** Paste any wallet and Copybara makes the same trades for you, sized and sold by your own rules. Or copy a top Polymarket bettor's bets, or a top Hyperliquid perps trader's positions.
 
 🌐 [copybara.trading](https://copybara.trading) · 🟢 [Status](https://copybara.trading/status) · 𝕏 [@CopybaraTrades](https://x.com/CopybaraTrades) · ✈️ [Telegram](https://t.me/CopybaraTrades)
 
 ## What it does
 
 - **Copy any wallet** on Robinhood Chain, Solana and Elysium. BNB Chain, Avalanche, Base and Ethereum are coming soon.
-- **Copy Polymarket bettors.** Browse the top bettors by win rate and profit, and copy their bets automatically.
+- **Top wallets.** The best traders on Robinhood Chain and Elysium, ranked every day, with a "Real traders only" switch that hides bots. Paste any wallet to see its figures.
+- **Copy Polymarket bettors.** Browse the top bettors by win rate and profit, and copy their bets automatically. Winning bets are claimed for you.
+- **Copy Hyperliquid perps traders.** Copy the best traders, or inverse trade the worst, with real money. Every position uses isolated margin, and your stop loss and take profit rest on Hyperliquid itself.
 - **Your size, your exits.** Set how much goes into each copy, and take profit, stop loss or sell when they sell.
 - **Fast.** Copybara watches the wallets you pick as their trades land, so your copy follows within seconds.
+- **Everything in one place.** One Wallets page for every balance, with deposits, withdrawals and moves between them; one page for all your positions; a shareable PnL card for every closed trade.
+- **$BARA.** Holding $BARA unlocks more copy slots, and 20% of its creator fees are paid to holders in HYPE. See [copybara.trading/tokenomics](https://copybara.trading/tokenomics).
 
 ## Built so nobody else can touch your funds
 
@@ -37,6 +41,6 @@
 
 ## Status
 
-Copybara is in private beta. Its application code is private. This repository holds its public documentation, changelog and issue tracker.
+Copybara is open to everyone, with no beta code needed. Its application code is private. This repository holds its public documentation, changelog and issue tracker.
 
 Only trust links and contract addresses published on [copybara.trading](https://copybara.trading).

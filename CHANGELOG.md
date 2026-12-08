@@ -2,17 +2,73 @@
 
 What changed in Copybara, newest first. Small fixes are grouped together.
 
-## 3 December 2026
+## 6 to 7 December 2026
 
-- **Hyperliquid: real-money perps copying, built and switched off.** Turn on real money in your perps wallet: a location check, a one-time approval of Copybara's 0.1% builder fee signed by your own wallet, add money from any Copybara balance or USDC on Arbitrum, take it out as USDC on Arbitrum. Copies open real positions with isolated margin, your stop loss and take profit resting on Hyperliquid itself, and a liquidation watch. Every order is checked by the guard before signing; the bot can never sign a transfer or a withdrawal. Real money opens once Copybara's own test run is done; until then copies stay on paper.
+- **Perps: moving a stop loss or take profit** shows what that price means for the trade, as a percentage and in dollars, before fees.
+- **Positions first:** with positions or bets open, your Positions box is the first box on each section's page.
+- **Token trading positions** are one Positions box with an Open / Closed switch, as on Perps.
+- **Deposit and Withdraw** everywhere, in place of "Add money" and "Take money out".
+- **Wallets:** one page with every place your money sits, and deposits, withdrawals and moves for each.
+- **PnL cards** in the Elysium look, with Save image, Copy image and Post on X; a card pops up for every closed trade, including perps.
+- **Fixes:**
+  - a copy's stop loss is placed once, not again and again;
+  - a perps copy's price limit follows your "skip if the price moved" setting;
+  - turning real money on no longer fails with "Something went wrong";
+  - moving money out of Elysium works again.
+- **Fomo:** the Fomo tab stays, and says Coming soon.
+- **Roadmap:** Shipped, Live now and Upcoming.
+
+## 5 December 2026
+
+- **Hyperliquid perps with real money are live,** for Bronze tier and up.
+
+## 3 to 4 December 2026
+
+- **Hyperliquid: real-money perps copying, built.** Turn on real money in your perps wallet: a location check, a one-time approval of Copybara's 0.1% builder fee signed by your own wallet, deposit from any Copybara balance or USDC on Arbitrum, withdraw as USDC on Arbitrum. Copies open real positions with isolated margin, your stop loss and take profit resting on Hyperliquid itself, and a liquidation watch. Every order is checked by the guard before signing; the bot can never sign a transfer or a withdrawal.
 - **Risk warning:** what leverage and liquidation mean for a perps copy.
+- **A shareable PnL card for every closed trade,** not just token sales.
+
+## 1 December 2026
+
+- **$BARA is live on Montra, on Elysium.** The contract address and launch proofs are on [copybara.trading/tokenomics](https://copybara.trading/tokenomics).
+- **Open to everyone:** no beta code needed.
+
+## 28 to 30 November 2026
+
+- **Top wallets:** the best Robinhood Chain and Elysium traders, ranked every day by Copybara itself, with:
+  - a "Real traders only" switch that hides bots;
+  - paste any wallet or Pons profile to see its figures;
+  - Copy this wallet, which opens the copy form filled in.
+- **New look:** Elysium, ancient Greek marble and gold by day, navy and gold by night, with the new mascot.
+- **$BARA holder rewards:** holders see the HYPE their wallets have earned.
+- **Every box can be minimised,** remembered per page.
+- **Move money** between your token trading, Polymarket and perps wallets.
+- **Setup guides** for token trading, Polymarket and perps.
+- **Sign-in on phones** through WalletConnect, for wallets other than MetaMask and Phantom.
+
+## 25 to 27 November 2026
+
+- **Hyperliquid perps:** the best and worst traders ranked every day, and copying them on paper (copy or inverse trade), with stop loss, take profit and a high-leverage warning.
+- **Join positions** a trader adds to (on by default, marked Joined).
+- **All positions:** token, Polymarket and perps positions on one page.
+- **Name copied wallets,** shown everywhere they appear.
+- **Polymarket: winning bets are claimed** into your Polymarket balance automatically.
+- **Chat:** message the team from the site; replies come by email.
+
+## 23 November 2026
+
+- **Polymarket:**
+  - Holder tier: one bettor, basic options, up to $25 a bet; Bronze tier and up: as many bettors as copied wallets;
+  - selling a bet asks first, with the price and what it returns;
+  - activity shows the price they paid, the price when Copybara checked, and how many seconds after their bet;
+  - the page shows wallet balance, open bets, profit and loss and copy slots along the top.
 
 ## 22 November 2026
 
 - **Status page:** [copybara.trading/status](https://copybara.trading/status) shows whether each part of Copybara is working, and any incidents.
 - **Polymarket: real-money bet copying.** Bets are placed from the bets service and checked by the guard before signing. Paper copies stop once betting opens.
 - **Polymarket: faster copies.** Bettors' bets are spotted on Polygon within seconds, not from Polymarket's trade list.
-- **Polymarket: add money** from your Copybara wallet, and see how much arrives before you move it.
+- **Polymarket: deposit** from your Copybara wallet, and see how much arrives before you move it.
 - **Polymarket: markets past their listed end time** are copied while they are still open.
 - **Top bettors:** a new column shows how many bets each bettor placed in the last 24 hours, 48 hours, 72 hours, week or 2 weeks.
 - **Home page:** a new FAQ.
